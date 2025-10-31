@@ -1,0 +1,66 @@
+<div class="cards-container">
+  <mat-card class="card accent-orange">
+    <mat-icon>storage</mat-icon>
+    <div>
+      <h3>Used Space</h3>
+      <p>49 / 50 GB</p>
+      <span>Get More Space</span>
+    </div>
+  </mat-card>
+
+  <mat-card class="card accent-green">
+    <mat-icon>attach_money</mat-icon>
+    <div>
+      <h3>Revenue</h3>
+      <p>$34,245</p>
+      <span>Last 24 Hours</span>
+    </div>
+  </mat-card>
+
+  <mat-card class="card accent-red">
+    <mat-icon>bug_report</mat-icon>
+    <div>
+      <h3>Fixed Issues</h3>
+      <p>75</p>
+      <span>Tracked from GitHub</span>
+    </div>
+  </mat-card>
+
+  <mat-card class="card accent-blue">
+    <mat-icon>group</mat-icon>
+    <div>
+      <h3>Followers</h3>
+      <p>+245</p>
+      <span>Just Updated</span>
+    </div>
+  </mat-card>
+</div>
+
+<div class="charts-container">
+  <mat-card>
+    <h3>Daily Sales</h3>
+    <canvas baseChart
+      [data]="dailySalesChartData"
+      [options]="chartOptions"
+      chartType="line"></canvas>
+    <small>55% increase in today sales</small>
+  </mat-card>
+
+  <mat-card>
+    <h3>Email Subscriptions</h3>
+    <canvas baseChart
+      [data]="emailChartData"
+      [options]="chartOptions"
+      chartType="bar"></canvas>
+    <small>Last campaign sent 2 days ago</small>
+  </mat-card>
+
+  <mat-card>
+    <h3>Completed Tasks</h3>
+    <canvas baseChart
+      [data]="tasksChartData"
+      [options]="chartOptions"
+      chartType="line"></canvas>
+    <small>Last campaign performance</small>
+  </mat-card>
+</div>
